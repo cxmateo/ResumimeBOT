@@ -90,6 +90,9 @@ El sistema permite a los usuarios buscar propiedades en lenguaje natural argenti
     <td align="center">
       <img src="assets/captura11.jpeg" width="220"/>
     </td>
+    <td align="center">
+      <img src="assets/captura12.jpeg" width="220"/>
+    </td>    
     <td align="center"></td>
   </tr>
 </table>
