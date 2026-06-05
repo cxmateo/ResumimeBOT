@@ -206,5 +206,5 @@ Desarrollo fullstack, automatizaciones e integraciones con IA.
 ---
 
 <p align="center">
-  <sub>ResumimeBot · Santa Fe, Argentina · Proyecto privado · 2024–2025</sub>
+  <sub>ResumimeBot · Santa Fe, Argentina · Proyecto privado · 2025–2026</sub>
 </p>
